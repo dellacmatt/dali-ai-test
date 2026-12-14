@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#E5484D">
+  <title>Little by Little</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="pp">
+  <main class="tracker-shell">
+    <header class="tracker-header">
+      <a class="pp-logo" href="index.html" aria-label="Little by Little home">
+        <span class="pp-logo__mark" aria-hidden="true">
+          <svg class="pp-doodle" viewBox="0 0 24 24">
+            <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+        </span>
+        Little by Little
+      </a>
+      <span class="header-note">Small steps count.</span>
+    </header>
+
+    <section aria-labelledby="page-title">
+      <h1 class="tracker-title" id="page-title">Your habits, one day at a time<span class="pp-mark">.</span></h1>
+      <p class="tracker-intro">A little check-in is all it takes. Keep showing up for yourself.</p>
+
+      <div class="pp-window tracker-window">
+        <div class="pp-window__bar">
+          <span class="window-bar-title">
+            <span class="pp-window__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            Your daily page
+          </span>
+          <span class="today-label" id="today-label"></span>
+        </div>
+
+        <div class="tracker-content">
+          <nav class="day-navigation" aria-label="Choose a day">
+            <button class="icon-button" id="previous-day" type="button" aria-label="Previous day">
+              <span aria-hidden="true">←</span>
+            </button>
+            <div class="day-navigation__date" aria-live="polite">
+              <strong id="selected-date"></strong>
+              <span id="selected-date-hint"></span>
+            </div>
+            <button class="icon-button" id="next-day" type="button" aria-label="Next day">
+              <span aria-hidden="true">→</span>
+            </button>
+          </nav>
+
+          <div class="week-picker" id="week-picker" aria-label="Days of this week"></div>
+          <p class="week-note">Pick a day to check in or look back.</p>
+
+          <section class="progress-panel" aria-live="polite">
+            <div class="progress-panel__copy">
+              <strong id="progress-title">Your day, your pace</strong>
+              <span id="progress-subtitle"></span>
+            </div>
+            <div class="progress-count" id="progress-count" aria-label="Habits completed">0/0</div>
+          </section>
+
+          <section class="weekly-summary" aria-labelledby="weekly-heading">
+            <div class="weekly-summary__top">
+              <div>
+                <h2 id="weekly-heading">This week, so far</h2>
+                <p id="weekly-caption">Your little wins add up.</p>
+              </div>
+              <strong class="weekly-summary__total" id="weekly-total">0 check-ins</strong>
+            </div>
+            <div class="weekly-bars" id="weekly-bars" aria-label="Daily habit check-ins this week"></div>
+          </section>
+
+          <section class="monthly-summary" aria-labelledby="monthly-heading">
+            <div class="monthly-summary__top">
+              <div>
+                <h2 id="monthly-heading">A month of small wins</h2>
+                <p id="monthly-caption">Every check-in counts.</p>
+              </div>
+              <div class="month-navigation">
+                <button class="icon-button" id="previous-month" type="button" aria-label="Previous month">←</button>
+                <strong id="month-label" aria-live="polite"></strong>
+                <button class="icon-button" id="next-month" type="button" aria-label="Next month">→</button>
+              </div>
+            </div>
+            <div class="month-calendar" id="month-calendar" aria-label="Monthly habit progress"></div>
+          </section>
+
+          <div class="habit-list" id="habit-list" aria-live="polite"></div>
+
+          <section class="add-section" aria-labelledby="add-heading">
+            <div class="add-section__heading">
+              <h2 id="add-heading">Make it a habit</h2>
+              <span>Start small, keep it yours</span>
+            </div>
+            <form class="add-form" id="add-form">
+              <label class="sr-only" for="habit-name">New habit name</label>
+              <input id="habit-name" name="habit" type="text" maxlength="60" placeholder="For example, stretch for 5 minutes" autocomplete="off" required>
+              <button class="pp-btn" type="submit">Add habit</button>
+            </form>
+            <p class="form-message" id="form-message" role="status"></p>
+          </section>
+        </div>
+      </div>
+
+      <footer class="tracker-footer">
+        <span aria-hidden="true">✦</span>
+        <span>Your progress belongs to you, and stays on this device.</span>
+      </footer>
+    </section>
+
+    <div class="goal-celebration" id="goal-celebration" role="status" aria-live="polite" aria-atomic="true" hidden>
+      <span class="goal-celebration__spark" aria-hidden="true">✦</span>
+      <span>
+        <strong>Monthly goal reached!</strong>
+        <span id="goal-celebration-message"></span>
+      </span>
+    </div>
+  </main>
+</body>
+</html>
