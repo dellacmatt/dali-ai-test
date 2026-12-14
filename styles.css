@@ -1,6 +1,6 @@
 /* Little by Little: app styles, using the Pen Pal design tokens. */
 :root {
-  --tracker-page-background: #E5484D;
+  --tracker-page-background: #C9363E;
 }
 
 body.pp {
@@ -926,4 +926,31 @@ body.pp {
   margin-top: 2px;
   color: var(--pp-graphite);
   font-size: 13px;
+}
+
+/* Keep all supporting text comfortably readable on phones. */
+@media (max-width: 600px) {
+  .tracker-window .pp-window__bar,
+  .today-label,
+  .day-navigation__date span,
+  .day-button__name,
+  .week-note,
+  .progress-panel__copy span,
+  .monthly-summary__top p,
+  .month-navigation strong,
+  .month-calendar__weekday,
+  .month-day__number,
+  .weekly-summary__top p,
+  .weekly-summary__total,
+  .weekly-day__count,
+  .weekly-day__label,
+  .habit-item__meta,
+  .habit-monthly-progress,
+  .streak-chip,
+  .add-section__heading span,
+  .form-message,
+  .tracker-footer,
+  .goal-celebration #goal-celebration-message {
+    font-size: 14px;
+  }
 }
