@@ -1,88 +1,75 @@
 /*
- * Pen Pal: tokens
- * Feel: a crisp white workspace. Big, heavy, tightly tracked headlines with
- * one word sitting in a soft yellow highlighter pill with a dot. Black pen
- * line doodles peek in from the margins. One blue button leads, a pale blue
- * one follows. App windows show pastel status chips. Grey hairlines, 10px
- * corners and soft shadows keep everything tidy and friendly.
+ * Sun Dapple: tokens
+ * Warm afternoon light through leaves. A full-bleed honey sunlight field with blurred leaf
+ * shadows, a huge soft swash serif wordmark in white, frosted cream app windows floating
+ * over the light, and a white dome that rises from the bottom of the hero to hold the
+ * one black pill button. Below the fold everything turns quiet: warm paper, ink text,
+ * a calm sans and honey only as a highlight.
  *
- * Fonts (free, Google Fonts):
- * <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+ * Fonts (free on Google Fonts):
+ * <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
  */
 :root {
   /* Surfaces */
-  --pp-paper: #FFFFFF;
-  --pp-wash: #F6F5F2;
-  --pp-sheet: #FBFBFA;
-  --pp-line: #E7E5E1;
-  --pp-line-strong: #D3D0CB;
+  --sd-paper: #FFFCF4;
+  --sd-cream: #FBF4E0;
+  --sd-linen: #F4EAD0;
+  --sd-line: #E9DDBC;
+  --sd-glass: rgba(255, 250, 236, .82);
+  --sd-glass-edge: rgba(255, 255, 255, .72);
 
-  /* Text */
-  --pp-ink: #191817;
-  --pp-graphite: #5E5B57;
-  --pp-pencil: #8F8B86;
+  /* Sunlight: only for the sun field, highlights and small marks */
+  --sd-sun: #F3BB2E;
+  --sd-sun-light: #F9D467;
+  --sd-sun-pale: #FCEBB4;
+  --sd-amber: #D8901C;
+  --sd-amber-deep: #A86512;
+  --sd-leaf-shadow: rgba(150, 88, 10, .32);
 
-  /* Action */
-  --pp-blue: #1F6FE5;
-  --pp-blue-deep: #1659BE;
-  --pp-blue-soft: #E8F1FD;
-  --pp-blue-text: #1A5FC7;
+  /* Text and the black pill */
+  --sd-ink: #231C10;
+  --sd-ink-soft: #3B3222;
+  --sd-soft: #75694F;
+  --sd-faint: #A89A79;
+  --sd-on-ink: #FFFCF4;
 
-  /* Highlighter */
-  --pp-sun: #FFE3A8;
-  --pp-sun-dot: #F5A30B;
-
-  /* Pastel chips: soft fill + strong dot/text */
-  --pp-lilac: #8E5BD9;
-  --pp-lilac-soft: #EEE7FB;
-  --pp-mint: #2E9A5D;
-  --pp-mint-soft: #E3F4EA;
-  --pp-sky: #2F7FD6;
-  --pp-sky-soft: #E4EEFC;
-  --pp-honey: #B9790A;
-  --pp-honey-soft: #FDF1D8;
-  --pp-peach: #D9603A;
-  --pp-peach-soft: #FDE8DE;
-
-  /* Pen doodles */
-  --pp-pen: #191817;
-  --pp-pen-width: 2.2px;
+  /* Small accents for window dots, status and charts */
+  --sd-sage: #8AA071;
+  --sd-clay: #D3784F;
+  --sd-alert: #B5401F;
 
   /* Fonts */
-  --pp-display: "Inter Tight", "Inter", "Helvetica Neue", Arial, sans-serif;
-  --pp-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --pp-weight-regular: 400;
-  --pp-weight-medium: 500;
-  --pp-weight-semibold: 600;
-  --pp-weight-bold: 700;
+  --sd-serif: "Fraunces", Georgia, serif;
+  --sd-sans: "Figtree", "Helvetica Neue", system-ui, sans-serif;
+  --sd-serif-feel: "SOFT" 100, "WONK" 1;
 
   /* Type scale */
-  --pp-text-display: clamp(44px, 7.4vw, 104px);
-  --pp-text-h1: clamp(38px, 5.4vw, 72px);
-  --pp-text-h2: clamp(30px, 3.8vw, 50px);
-  --pp-text-h3: 20px;
-  --pp-text-lead: 20px;
-  --pp-text-body: 16px;
-  --pp-text-small: 14px;
-  --pp-text-micro: 12px;
-  --pp-tracking-display: -.045em;
-  --pp-tracking-head: -.03em;
-  --pp-leading-display: 1.02;
+  --sd-text-mark: clamp(84px, 22vw, 330px);
+  --sd-text-hero: clamp(40px, 5.6vw, 80px);
+  --sd-text-h2: clamp(34px, 4.2vw, 58px);
+  --sd-text-h3: 24px;
+  --sd-text-lead: 20px;
+  --sd-text-body: 17px;
+  --sd-text-small: 14px;
+  --sd-text-label: 13px;
+  --sd-weight-display: 350;
+  --sd-tracking-display: -0.025em;
 
   /* Shape */
-  --pp-radius-sm: 6px;
-  --pp-radius: 10px;
-  --pp-radius-lg: 16px;
-  --pp-radius-pill: 999px;
-  --pp-border: 1px solid var(--pp-line);
-  --pp-shadow-sm: 0 1px 2px rgba(25, 24, 23, .06);
-  --pp-shadow: 0 1px 2px rgba(25, 24, 23, .04), 0 12px 32px -12px rgba(25, 24, 23, .14);
-  --pp-shadow-window: 0 2px 4px rgba(25, 24, 23, .04), 0 30px 70px -30px rgba(25, 24, 23, .22);
-  --pp-focus: 0 0 0 3px rgba(31, 111, 229, .25);
+  --sd-radius-xl: 32px;
+  --sd-radius-lg: 20px;
+  --sd-radius: 14px;
+  --sd-radius-sm: 10px;
+  --sd-pill: 999px;
+  --sd-border: 1px solid var(--sd-line);
+  --sd-shadow-window: 0 40px 80px -30px rgba(120, 72, 8, .45), 0 12px 24px -12px rgba(120, 72, 8, .25);
+  --sd-shadow-soft: 0 18px 40px -24px rgba(120, 72, 8, .35);
+  --sd-focus: 0 0 0 3px var(--sd-paper), 0 0 0 5px var(--sd-amber);
 
   /* Space */
-  --pp-gutter: 32px;
-  --pp-container: 1200px;
-  --pp-narrow: 680px;
-  --pp-section: clamp(72px, 9vw, 128px);
+  --sd-container: 1200px;
+  --sd-narrow: 720px;
+  --sd-gutter: clamp(18px, 3vw, 40px);
+  --sd-section: clamp(72px, 9vw, 128px);
+  --sd-gap: 24px;
 }

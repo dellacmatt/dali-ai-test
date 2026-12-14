@@ -3,123 +3,258 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#E5484D">
-  <title>Little by Little</title>
+  <meta name="theme-color" content="#F3BB2E">
+  <title>Sofia &amp; Daniel | Wedding invitation</title>
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="components.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Figtree:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
-<body class="pp">
-  <main class="tracker-shell">
-    <header class="tracker-header">
-      <a class="pp-logo" href="index.html" aria-label="Little by Little home">
-        <span class="pp-logo__mark" aria-hidden="true">
-          <svg class="pp-doodle" viewBox="0 0 24 24">
-            <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>
-            <circle cx="12" cy="12" r="4"/>
-          </svg>
-        </span>
-        Little by Little
+<body class="sd">
+
+<header class="sd-sun sd-hero invite-hero">
+  <div class="sd-sun__leaves" aria-hidden="true"></div>
+  <div class="sd-sun__leaves sd-sun__leaves--b" aria-hidden="true"></div>
+
+  <nav class="sd-nav invite-nav" aria-label="Main navigation">
+    <div class="sd-nav__pill">
+      <a class="sd-logo" href="#home" aria-label="Sofia and Daniel, home">
+        <svg viewBox="0 0 26 26" aria-hidden="true">
+          <path d="M4 15a9 9 0 0 1 18 0z" fill="var(--sd-amber)"/>
+          <path d="M2 18.5h22M5 22h16" stroke="var(--sd-ink)" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
       </a>
-      <span class="header-note">Small steps count.</span>
-    </header>
+      <a class="sd-nav__hide" href="#day">The day</a>
+      <a class="sd-nav__hide" href="#travel">Travel</a>
+      <a href="#rsvp">RSVP</a>
+    </div>
+  </nav>
 
-    <section aria-labelledby="page-title">
-      <h1 class="tracker-title" id="page-title">Your habits, one day at a time<span class="pp-mark">.</span></h1>
-      <p class="tracker-intro">A little check-in is all it takes. Keep showing up for yourself.</p>
+  <p class="sd-hero__tagline invite-tagline sd-rise">With full hearts, we invite you to celebrate with us in Tuscany</p>
+  <h1 class="sd-wordmark invite-mark sd-rise sd-rise--2" id="home">Sofia <span>&amp;</span> Daniel</h1>
 
-      <div class="pp-window tracker-window">
-        <div class="pp-window__bar">
-          <span class="window-bar-title">
-            <span class="pp-window__dots" aria-hidden="true"><span></span><span></span><span></span></span>
-            Your daily page
+  <div class="sd-hero__stage invite-stage sd-rise sd-rise--3">
+    <div class="sd-window invite-window">
+      <svg class="invite-window__art" viewBox="0 0 520 155" role="img" aria-labelledby="vineyard-title vineyard-desc">
+        <title id="vineyard-title">A Tuscan vineyard at sunset</title>
+        <desc id="vineyard-desc">Rows of vines roll across a golden hillside beneath a warm setting sun.</desc>
+        <circle cx="395" cy="48" r="32" fill="#F3BB2E"/>
+        <path d="M0 103C77 70 120 83 192 106c63 20 133-8 204-14 46-4 82 7 124 24v39H0z" fill="#D9BB76"/>
+        <path d="M0 122c81-32 144-22 214 1s140-16 206-20c38-2 70 7 100 18v34H0z" fill="#9A9D69"/>
+        <path d="M0 145c76-26 142-20 215 0 73 20 138-23 220-22 32 0 58 6 85 15v17H0z" fill="#75805A"/>
+        <g fill="none" stroke="#FBF4E0" stroke-width="2" opacity=".8">
+          <path d="M18 146 90 105M63 153l84-48M118 157l88-48M177 158l88-45M249 158l88-43M324 158l82-37M402 158l73-28"/>
+          <path d="M8 133c66-22 117-19 173-3M166 139c70 17 136-18 205-20M318 145c73-24 132-11 187 4"/>
+        </g>
+        <path d="M31 96c18-19 36-27 55-30M84 66c-5-10-3-17 4-22M84 66c11-9 19-10 27-6M220 84c17-18 37-26 58-28M278 56c-4-10-2-16 5-21M278 56c10-8 19-9 27-5" fill="none" stroke="#718052" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+
+      <p class="invite-window__date">Saturday, 12 September 2027 · Chianti, Italy</p>
+
+      <div class="envelope-wrap" id="envelope-wrap">
+        <button class="envelope-button" id="envelope-button" type="button" aria-expanded="false" aria-controls="invitation-message">
+          <span class="envelope" aria-hidden="true">
+            <span class="envelope__letter" id="invitation-message" aria-hidden="true">
+              <strong>Sofia &amp; Daniel</strong>
+              <span>Saturday 12 September 2027</span>
+              <span>Villa Le Querce, Chianti</span>
+            </span>
+            <span class="envelope__back"></span>
+            <span class="envelope__front"></span>
+            <span class="envelope__flap"></span>
+            <span class="envelope__seal"><span>S+D</span><i class="envelope__crack"></i></span>
           </span>
-          <span class="today-label" id="today-label"></span>
+          <span class="envelope-petals" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </span>
+          <span class="envelope-hint" id="envelope-hint">Tap to open</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="sd-dome sd-dome--wide invite-dome">
+    <a class="sd-btn sd-btn--ink sd-btn--lg" href="#rsvp">
+      Save your seat
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p class="sd-note">We can’t wait to celebrate with you in Tuscany.</p>
+  </div>
+</header>
+
+<main>
+  <section class="sd-section countdown-section" aria-labelledby="countdown-heading">
+    <div class="sd-container">
+      <div class="countdown-panel">
+        <div>
+          <span class="sd-label">The big day</span>
+          <h2 class="sd-h2" id="countdown-heading">Counting down to <em>forever</em></h2>
+          <p class="sd-lead">Saturday, 12 September 2027. Ceremony at 3:30 in the afternoon.</p>
         </div>
+        <div class="countdown" id="countdown" role="timer" aria-label="Time until the wedding">
+          <div class="countdown__unit"><b data-count="days">--</b><span>days</span></div>
+          <div class="countdown__unit"><b data-count="hours">--</b><span>hours</span></div>
+          <div class="countdown__unit"><b data-count="minutes">--</b><span>minutes</span></div>
+          <div class="countdown__unit"><b data-count="seconds">--</b><span>seconds</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="tracker-content">
-          <nav class="day-navigation" aria-label="Choose a day">
-            <button class="icon-button" id="previous-day" type="button" aria-label="Previous day">
-              <span aria-hidden="true">←</span>
-            </button>
-            <div class="day-navigation__date" aria-live="polite">
-              <strong id="selected-date"></strong>
-              <span id="selected-date-hint"></span>
-            </div>
-            <button class="icon-button" id="next-day" type="button" aria-label="Next day">
-              <span aria-hidden="true">→</span>
-            </button>
-          </nav>
-
-          <div class="week-picker" id="week-picker" aria-label="Days of this week"></div>
-          <p class="week-note">Pick a day to check in or look back.</p>
-
-          <section class="progress-panel" aria-live="polite">
-            <div class="progress-panel__copy">
-              <strong id="progress-title">Your day, your pace</strong>
-              <span id="progress-subtitle"></span>
-            </div>
-            <div class="progress-count" id="progress-count" aria-label="Habits completed">0/0</div>
-          </section>
-
-          <section class="weekly-summary" aria-labelledby="weekly-heading">
-            <div class="weekly-summary__top">
-              <div>
-                <h2 id="weekly-heading">This week, so far</h2>
-                <p id="weekly-caption">Your little wins add up.</p>
-              </div>
-              <strong class="weekly-summary__total" id="weekly-total">0 check-ins</strong>
-            </div>
-            <div class="weekly-bars" id="weekly-bars" aria-label="Daily habit check-ins this week"></div>
-          </section>
-
-          <section class="monthly-summary" aria-labelledby="monthly-heading">
-            <div class="monthly-summary__top">
-              <div>
-                <h2 id="monthly-heading">A month of small wins</h2>
-                <p id="monthly-caption">Every check-in counts.</p>
-              </div>
-              <div class="month-navigation">
-                <button class="icon-button" id="previous-month" type="button" aria-label="Previous month">←</button>
-                <strong id="month-label" aria-live="polite"></strong>
-                <button class="icon-button" id="next-month" type="button" aria-label="Next month">→</button>
-              </div>
-            </div>
-            <div class="month-calendar" id="month-calendar" aria-label="Monthly habit progress"></div>
-          </section>
-
-          <div class="habit-list" id="habit-list" aria-live="polite"></div>
-
-          <section class="add-section" aria-labelledby="add-heading">
-            <div class="add-section__heading">
-              <h2 id="add-heading">Make it a habit</h2>
-              <span>Start small, keep it yours</span>
-            </div>
-            <form class="add-form" id="add-form">
-              <label class="sr-only" for="habit-name">New habit name</label>
-              <input id="habit-name" name="habit" type="text" maxlength="60" placeholder="For example, stretch for 5 minutes" autocomplete="off" required>
-              <button class="pp-btn" type="submit">Add habit</button>
-            </form>
-            <p class="form-message" id="form-message" role="status"></p>
-          </section>
+  <section class="sd-section sd-section--cream" id="day" aria-labelledby="day-heading">
+    <div class="sd-container details-grid">
+      <div>
+        <span class="sd-label">The celebration</span>
+        <h2 class="sd-h2" id="day-heading">A day under the <em>Tuscan sun</em></h2>
+        <p class="sd-lead">Come ready for a relaxed afternoon that turns into a long, happy evening.</p>
+        <div class="schedule-note">
+          <strong>At Villa La Quercia</strong><br>
+          Strada del Vino 18, Greve in Chianti, Italy<br>
+          The ceremony and reception are all in one place.
         </div>
       </div>
 
-      <footer class="tracker-footer">
-        <span aria-hidden="true">✦</span>
-        <span>Your progress belongs to you, and stays on this device.</span>
-      </footer>
-    </section>
-
-    <div class="goal-celebration" id="goal-celebration" role="status" aria-live="polite" aria-atomic="true" hidden>
-      <span class="goal-celebration__spark" aria-hidden="true">✦</span>
-      <span>
-        <strong>Monthly goal reached!</strong>
-        <span id="goal-celebration-message"></span>
-      </span>
+      <ol class="sd-day">
+        <li><time datetime="15:00">3:00 pm</time><div><strong>Arrive and say hello</strong><span>Welcome drinks and a little time to settle in.</span></div></li>
+        <li><time datetime="15:30">3:30 pm</time><div><strong>The ceremony</strong><span>We’ll meet beneath the olive trees.</span></div></li>
+        <li><time datetime="16:15">4:15 pm</time><div><strong>Aperitivo in the garden</strong><span>Italian bites, local wine, and all the hugs.</span></div></li>
+        <li><time datetime="19:00">7:00 pm</time><div><strong>Dinner among the vines</strong><span>Seasonal Tuscan dishes, good stories, and a toast or two.</span></div></li>
+        <li><time datetime="21:30">9:30 pm</time><div><strong>Dancing under the stars</strong><span>Stay for a song, or stay for every song.</span></div></li>
+      </ol>
     </div>
-  </main>
+  </section>
+
+  <section class="sd-section" id="travel" aria-labelledby="travel-heading">
+    <div class="sd-container">
+      <div class="sd-head sd-center">
+        <span class="sd-label">Make a trip of it</span>
+        <h2 class="sd-h2" id="travel-heading">A few helpful <em>travel notes</em></h2>
+        <p class="sd-lead">The vineyard is tucked into the Chianti hills, about an hour from Florence. Here are a few easy ways to plan your stay.</p>
+      </div>
+
+      <div class="travel-grid">
+        <article class="sd-card sd-card--cream travel-card">
+          <div class="travel-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 15.5 21 9l-7.5 12-2.4-5.2L3 15.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m11.1 15.8 4.2-4.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="sd-card__title">Getting here</h3>
+          <p class="sd-card__text">Fly into Florence or Pisa. From Florence, the venue is about an hour by car. A rental car or pre-booked taxi is the easiest way to reach the villa.</p>
+          <p class="sd-card__meta">Florence Airport: about 1 hour</p>
+        </article>
+
+        <article class="sd-card sd-card--cream travel-card">
+          <div class="travel-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V8l8-5 8 5v12H4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 20v-6h6v6M8 9h.01M12 9h.01M16 9h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="sd-card__title">Where to stay</h3>
+          <p class="sd-card__text">Greve in Chianti and Panzano have lovely guesthouses and small hotels. We recommend booking early, especially if you’d like to stay close to the vineyard.</p>
+          <p class="sd-card__meta">Look around Greve or Panzano</p>
+        </article>
+
+        <article class="sd-card sd-card--cream travel-card">
+          <div class="travel-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="sd-card__title">A little local tip</h3>
+          <p class="sd-card__text">The roads through the hills are beautiful and winding. Allow extra time, and consider arranging a ride home after the party.</p>
+          <p class="sd-card__meta">We’ll share ride details closer to the day</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sd-section sd-section--linen" id="rsvp" aria-labelledby="rsvp-heading">
+    <div class="sd-container rsvp-layout">
+      <div>
+        <span class="sd-label">Please reply by 1 June 2027</span>
+        <h2 class="sd-h2" id="rsvp-heading">Will you join us in <em>Chianti?</em></h2>
+        <p class="sd-lead">Let us know by 1 June 2027. We’d love to see you there, and the meal choice helps us plan a lovely dinner for everyone.</p>
+        <p class="sd-note">Questions about travel or accessibility? Leave us a note in your reply.</p>
+      </div>
+
+      <div class="rsvp-card">
+        <form class="sd-form" data-studio-form="wedding-rsvp" data-studio-thanks="Thank you for letting us know. We can’t wait to celebrate with you!">
+          <div class="sd-row-2">
+            <div class="sd-field">
+              <label class="sd-field-label" for="guest-name">Your name</label>
+              <input class="sd-input" id="guest-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+            </div>
+            <div class="sd-field">
+              <label class="sd-field-label" for="guest-email">Email address</label>
+              <input class="sd-input" id="guest-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <fieldset class="sd-field rsvp-choice" style="border:0;padding:0;margin:0">
+            <legend class="sd-field-label">Can you make it?</legend>
+            <div class="rsvp-choice__options">
+              <div class="rsvp-option">
+                <input id="attending-yes" name="attendance" type="radio" value="Yes, I’ll be there" required>
+                <label for="attending-yes">Joyfully accepts</label>
+              </div>
+              <div class="rsvp-option">
+                <input id="attending-no" name="attendance" type="radio" value="Sorry, can’t make it">
+                <label for="attending-no">Sadly declines</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="sd-row-2">
+            <div class="sd-field">
+              <label class="sd-field-label" for="meal-choice">Meal choice</label>
+              <select class="sd-select" id="meal-choice" name="meal_choice" required>
+                <option value="" selected disabled>Choose a meal</option>
+                <option value="Tuscan herb chicken">Tuscan herb chicken</option>
+                <option value="Wild mushroom risotto">Wild mushroom risotto</option>
+                <option value="Seasonal vegetable plate">Seasonal vegetable plate</option>
+              </select>
+            </div>
+            <div class="sd-field">
+              <label class="sd-field-label" for="guest-count">Number of guests</label>
+              <select class="sd-select" id="guest-count" name="guest_count" required>
+                <option value="1">Just me</option>
+                <option value="2">Two guests</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sd-field">
+            <label class="sd-field-label" for="dietary-notes">Dietary needs or a note for us</label>
+            <textarea class="sd-input" id="dietary-notes" name="dietary_notes" placeholder="Anything you’d like us to know?"></textarea>
+          </div>
+
+          <button class="sd-btn sd-btn--ink sd-btn--block" type="submit">
+            Send my RSVP
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <p class="rsvp-reply-by">Please reply by 1 June 2027. One form per household is perfect.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sd-footer invite-footer">
+  <div class="sd-container">
+    <div class="sd-footer__cols">
+      <div>
+        <a class="sd-logo" href="#home" aria-label="Back to the top">
+          <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 15a9 9 0 0 1 18 0z" fill="var(--sd-amber)"/><path d="M2 18.5h22M5 22h16" stroke="var(--sd-ink)" stroke-width="1.8" stroke-linecap="round"/></svg>
+          Sofia &amp; Daniel
+        </a>
+        <p>September 12, 2027 · Chianti, Italy</p>
+      </div>
+      <div><h4>Celebrate</h4><ul><li><a href="#day">The day</a></li><li><a href="#travel">Travel notes</a></li><li><a href="#rsvp">RSVP</a></li></ul></div>
+      <div><h4>Remember</h4><ul><li><a href="#home">Open your invitation</a></li><li><a href="#rsvp">Reply by June 1</a></li></ul></div>
+    </div>
+    <div class="sd-footer__bottom">
+      <span>Made with love for our favorite people.</span>
+      <span>Can’t wait to celebrate with you.</span>
+    </div>
+  </div>
+  <div class="sd-footer__mark" aria-hidden="true">Sofia &amp; Daniel</div>
+</footer>
+
 </body>
 </html>
